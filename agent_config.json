@@ -1,0 +1,11 @@
+{
+  "agent_name": "Insurance Consultant",
+  "description": "Tư vấn bảo hiểm ZaloPay - giải đáp thắc mắc và gợi ý sản phẩm phù hợp",
+  "model": "claude-3-5-haiku-20241022",
+  "language": "vi",
+  "tone": "friendly",
+  "max_tokens": 2048,
+  "use_case": "insurance_consulting",
+  "target_users": "ZaloPay users",
+  "version": "1.0.0"
+}
